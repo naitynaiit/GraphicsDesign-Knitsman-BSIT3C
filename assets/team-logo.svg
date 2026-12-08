@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="800"
+   height="800"
+   viewBox="0 0 800 800"
+   version="1.1"
+   id="svg6"
+   sodipodi:docname="knitsman-logo.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <title
+     id="title1">Knitsman – primary logo</title>
+  <sodipodi:namedview
+     id="namedview"
+     pagecolor="#F4E1DE"
+     inkscape:document-units="px"
+     bordercolor="#111111"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#d1d1d1"
+     showguides="false"
+     inkscape:zoom="0.62875"
+     inkscape:cx="308.54871"
+     inkscape:cy="460.43738"
+     inkscape:window-width="1366"
+     inkscape:window-height="711"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer-bg" />
+  <defs
+     id="defs1">
+    <clipPath
+       id="ballClip">
+      <circle
+         cx="118"
+         cy="132"
+         r="68"
+         id="circle1" />
+    </clipPath>
+  </defs>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Background"
+     id="layer-bg">
+    <rect
+       id="background"
+       x="0"
+       y="0"
+       width="800"
+       height="800"
+       fill="#F4E1DE" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Icon"
+     id="layer-icon" />
+  <g
+     id="g10"
+     transform="translate(1,-32.086807)">
+    <g
+       id="icon"
+       transform="matrix(1.25,0,0,1.25,251.31758,213.82977)"
+       fill="none"
+       stroke="#7A2840"
+       stroke-linecap="round">
+      <g
+         id="yarn-wraps"
+         clip-path="url(#ballClip)"
+         stroke-width="5">
+        <path
+           d="m 44,104 q 74,-34 152,8"
+           id="path1" />
+        <path
+           d="m 44,126 q 74,-34 152,10"
+           id="path2" />
+        <path
+           d="m 44,150 q 74,-34 152,10"
+           id="path3" />
+        <path
+           d="m 44,174 q 74,-34 152,10"
+           id="path4" />
+        <path
+           d="m 150,58 q -32,74 2,148"
+           id="path5" />
+        <path
+           d="m 176,70 q -30,62 2,126"
+           id="path6" />
+      </g>
+      <circle
+         id="yarn-ball-outline"
+         cx="118"
+         cy="132"
+         r="68"
+         stroke-width="6" />
+      <path
+         id="strand"
+         d="M 165.33147,84.668528 C 177.92122,73.926059 189.1121,66.252867 193.30869,55.510398"
+         stroke-width="3.66294" />
+      <path
+         id="heart"
+         d="m 193.27634,54.906561 c -12,-10 -17,-22 -10,-27 5,-4 10,-1 10,4 0,-5 5,-8 10,-4 7,5 2,17 -10,27 z"
+         fill="#C8735E"
+         stroke-width="4"
+         stroke-linejoin="round" />
+      <g
+         id="crochet-hook">
+        <line
+           id="hook-gap"
+           x1="40"
+           y1="56"
+           x2="206"
+           y2="222"
+           stroke="#F4E1DE"
+           stroke-width="18" />
+        <line
+           id="hook-shaft"
+           x1="40"
+           y1="56"
+           x2="206"
+           y2="222"
+           stroke-width="6" />
+        <line
+           id="hook-handle"
+           x1="170"
+           y1="186"
+           x2="206"
+           y2="222"
+           stroke-width="14" />
+        <path
+           id="hook-tip"
+           d="M 40,56 C 32,50 30,40 38,36 c 6,-3 10,2 8,7"
+           stroke-width="6" />
+      </g>
+    </g>
+    <g
+       inkscape:groupmode="layer"
+       inkscape:label="Text"
+       id="layer-text">
+      <text
+         id="brand-name"
+         x="400"
+         y="573"
+         text-anchor="middle"
+         font-family="Fraunces, Georgia, serif"
+         font-weight="600"
+         font-size="84"
+         letter-spacing="-1"
+         fill="#7A2840"
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:84px;font-family:Fraunces, Georgia, serif;-inkscape-font-specification:'Fraunces, Georgia, serif, Semi-Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;letter-spacing:-1;text-anchor:middle;fill:#7A2840"><tspan
+           sodipodi:role="line"
+           id="tspan10"
+           x="399.5"
+           y="573">Knitsman</tspan></text>
+      <text
+         id="tagline"
+         x="400"
+         y="620"
+         text-anchor="middle"
+         font-family="'DM Sans', Arial, sans-serif"
+         font-weight="500"
+         font-size="18"
+         letter-spacing="5"
+         fill="#7A2840"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:18px;font-family:Sans;-inkscape-font-specification:'Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;letter-spacing:5;text-anchor:middle;fill:#7A2840"><tspan
+           sodipodi:role="line"
+           id="tspan9"
+           x="402.5"
+           y="620">Est since 1999</tspan></text>
+      <line
+         id="dash-left"
+         x1="234"
+         y1="614"
+         x2="290"
+         y2="614"
+         stroke="#C8735E"
+         stroke-width="3"
+         stroke-dasharray="6, 4" />
+      <line
+         id="dash-right"
+         x1="515"
+         y1="614"
+         x2="571"
+         y2="614"
+         stroke="#C8735E"
+         stroke-width="3"
+         stroke-dasharray="6, 4" />
+    </g>
+  </g>
+  <metadata
+     id="metadata10">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>Knitsman – primary logo</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>

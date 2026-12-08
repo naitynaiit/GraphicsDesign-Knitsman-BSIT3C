@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BA in Tailoring | Southern Leyte State University</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-lockup">
+        <div class="media-slot logo-circle">
+          <img src="assets/program-logo.svg" alt="BA in Tailoring Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <span class="slot-fallback">SEAL</span>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">BA in Tailoring</span>
+          <span class="brand-sub">SLSU SYSTEM</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#top" class="nav-link active">Home</a>
+        <a href="#overview" class="nav-link">Overview</a>
+        <a href="#curriculum" class="nav-link">Curriculum</a>
+        <a href="#careers" class="nav-link">Careers</a>
+        <a href="about.html" class="nav-link">About Us</a>
+      </nav>
+
+      <button class="btn btn-navy open-apply-modal" type="button">Apply Now</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO BANNER ================= -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-card">
+          <!-- Left Warm Cream Column -->
+          <div class="hero-left">
+            <span class="hero-accent-line"></span>
+            <p class="eyebrow">SLSU • BACHELOR OF ARTS IN TAILORING</p>
+            <h1 class="hero-title">NEW BESPOKE<br />CRAFT DEGREE</h1>
+            <p class="hero-desc">
+              Welcome to the future of Filipino garment architecture. Master pattern engineering,
+              sustainable textiles, and couture construction at Southern Leyte State University.
+            </p>
+            <div class="hero-actions">
+              <button class="btn btn-navy open-apply-modal" type="button">Apply Now</button>
+              <a href="#overview" class="btn-ghost">Learn More <span aria-hidden="true">→</span></a>
+            </div>
+            <!-- Subtle stitched curve motif -->
+            <svg class="hero-stitch-motif" viewBox="0 0 180 70" fill="none" aria-hidden="true">
+              <path d="M5 62 C55 62, 95 10, 175 12" stroke="#C59B43" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="5 5" />
+            </svg>
+          </div>
+
+          <!-- Right Photo Slot -->
+          <div class="hero-right">
+            <div class="media-slot hero-photo-slot">
+              <img src="assets/hero-tailoring.png" alt="Tailoring studio mannequin fitting" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="slot-fallback photo-placeholder">
+                <strong>[ Hero Tailoring Photo ]</strong>
+                <span>Add assets/hero-tailoring.jpg</span>
+              </div>
+            </div>
+            <div class="hero-photo-bar">
+              <span>STUDIO ATELIER • AY 2026–2027</span>
+              <span>SOGOD MAIN CAMPUS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CURRICULUM SECTION ================= -->
+    <section id="curriculum" class="section curriculum-section">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow">THE CURRICULUM</p>
+            <h2 class="section-title">The craft, from every angle.</h2>
+          </div>
+          <span class="program-duration-tag">4-Year Bachelor’s Program</span>
+        </div>
+
+        <!-- Interactive Filter Tabs -->
+        <div class="tab-bar" role="tablist" aria-label="Curriculum Categories">
+          <button class="tab-btn active" data-filter="all" type="button">Core Curriculum</button>
+          <button class="tab-btn" data-filter="pattern" type="button">Patternmaking <span class="chev">⌄</span></button>
+          <button class="tab-btn" data-filter="couture" type="button">Couture Craft <span class="chev">⌄</span></button>
+          <button class="tab-btn" data-filter="textile" type="button">Textiles &amp; CAD <span class="chev">⌄</span></button>
+          <button class="tab-btn" data-filter="business" type="button">Atelier Business <span class="chev">⌄</span></button>
+        </div>
+
+        <!-- 4-Column Curriculum Cards -->
+        <div class="curriculum-grid">
+          <article class="studio-card" data-category="pattern">
+            <div class="media-slot card-image-box">
+              <img src="assets/card-pattern.png" alt="Pattern drafting and measurement" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="slot-fallback photo-placeholder">
+                <strong>[ Pattern Photo ]</strong>
+                <span>assets/card-pattern.jpg</span>
+              </div>
+            </div>
+            <div class="studio-card-footer">
+              <div>
+                <h3>Pattern Engineering</h3>
+                <p>3D Draping &amp; Anatomical Fit</p>
+              </div>
+              <button class="icon-square-btn open-pillar-modal" data-pillar="pattern" aria-label="View Pattern Engineering details" type="button">→</button>
+            </div>
+          </article>
+
+          <article class="studio-card" data-category="couture">
+            <div class="media-slot card-image-box">
+              <img src="assets/card-couture.png" alt="Bespoke suit and couture construction" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="slot-fallback photo-placeholder">
+                <strong>[ Couture Photo ]</strong>
+                <span>assets/card-couture.jpg</span>
+              </div>
+            </div>
+            <div class="studio-card-footer">
+              <div>
+                <h3>Couture Construction</h3>
+                <p>Canvas Suiting &amp; Barong Craft</p>
+              </div>
+              <button class="icon-square-btn open-pillar-modal" data-pillar="couture" aria-label="View Couture Construction details" type="button">→</button>
+            </div>
+          </article>
+
+          <article class="studio-card" data-category="textile">
+            <div class="media-slot card-image-box">
+              <img src="assets/card-textile.png" alt="Sustainable natural textiles" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="slot-fallback photo-placeholder">
+                <strong>[ Textile Photo ]</strong>
+                <span>assets/card-textile.jpg</span>
+              </div>
+            </div>
+            <div class="studio-card-footer">
+              <div>
+                <h3>Textile Sustainability</h3>
+                <p>Natural Fibers &amp; Zero-Waste Cut</p>
+              </div>
+              <button class="icon-square-btn open-pillar-modal" data-pillar="textile" aria-label="View Textile Sustainability details" type="button">→</button>
+            </div>
+          </article>
+
+          <article class="studio-card" data-category="business">
+            <div class="media-slot card-image-box">
+              <img src="assets/card-cad.png" alt="Apparel CAD and studio management" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="slot-fallback photo-placeholder">
+                <strong>[ CAD &amp; Atelier Photo ]</strong>
+                <span>assets/card-cad.jpg</span>
+              </div>
+            </div>
+            <div class="studio-card-footer">
+              <div>
+                <h3>Atelier &amp; Apparel CAD</h3>
+                <p>3D Simulation &amp; Brand Launch</p>
+              </div>
+              <button class="icon-square-btn open-pillar-modal" data-pillar="business" aria-label="View Atelier and Apparel CAD details" type="button">→</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROGRAM OVERVIEW DARK BLOCK ================= -->
+    <section id="overview" class="section overview-section">
+      <div class="container">
+        <div class="overview-navy-card">
+          <div class="overview-left">
+            <p class="eyebrow eyebrow-gold">PROGRAM OVERVIEW</p>
+            <h2 class="overview-title">Craftsmanship Meets<br />Academic Precision</h2>
+            <p class="overview-copy">
+              Proposed for Southern Leyte State University, the BA in Tailoring elevates
+              garment craft into a rigorous fine and applied discipline—bridging Filipino
+              sartorial heritage with pattern engineering, digital CAD tools, and ethical fashion.
+            </p>
+          </div>
+
+          <div class="overview-stats">
+            <div class="stat-row">
+              <span class="stat-metric">80%</span>
+              <span class="stat-label">Hands-on Studio &amp; Pattern Lab Hours</span>
+            </div>
+            <div class="stat-row">
+              <span class="stat-metric">4 Yrs</span>
+              <span class="stat-label">Full Bachelor of Arts Curriculum + Capstone Showcase</span>
+            </div>
+            <div class="stat-row">
+              <span class="stat-metric">OJT</span>
+              <span class="stat-label">Industry Immersion with Couture &amp; Apparel Houses</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CAREER OPPORTUNITIES ================= -->
+    <section id="careers" class="section careers-section">
+      <div class="container">
+        <p class="eyebrow">CAREER OPPORTUNITIES</p>
+        <h2 class="section-title">Graduate Pathways</h2>
+
+        <div class="careers-grid">
+          <article class="career-card">
+            <span class="career-num">01</span>
+            <hr class="career-rule" />
+            <h3>Master Bespoke Tailor</h3>
+            <p>Lead custom menswear, formal bridal, and heritage Barong tailoring studios.</p>
+          </article>
+
+          <article class="career-card">
+            <span class="career-num">02</span>
+            <hr class="career-rule" />
+            <h3>Technical Apparel Designer</h3>
+            <p>Engineer fit specs, size grading, and digital CAD tech packs for fashion houses.</p>
+          </article>
+
+          <article class="career-card">
+            <span class="career-num">03</span>
+            <hr class="career-rule" />
+            <h3>Costume &amp; Wardrobe Director</h3>
+            <p>Design and construct period and contemporary garments for film, theater, and media.</p>
+          </article>
+
+          <article class="career-card">
+            <span class="career-num">04</span>
+            <hr class="career-rule" />
+            <h3>Sustainable Brand Founder</h3>
+            <p>Launch ethical ready-to-wear labels, circular repair labs, and independent ateliers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <div class="media-slot logo-circle footer-seal">
+          <img src="assets/slsu-seal.png" alt="SLSU Institutional Seal" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <span class="slot-fallback">SLSU</span>
+        </div>
+        <div>
+          <h3>Southern Leyte State University</h3>
+          <p>Bachelor of Arts in Tailoring • Main Campus, San Roque, Sogod, Southern Leyte</p>
+        </div>
+      </div>
+
+      <a href="about.html" class="agency-credit-card">
+        <div class="media-slot agency-thumb">
+          <img src="assets/TEAM LOGO - LIGHT.svg" alt="Knitsman Studio Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <span class="slot-fallback">KNITSMAN</span>
+        </div>
+        <div>
+          <span class="credit-kicker">DESIGNED BY</span>
+          <strong class="credit-name">Knitsman Studio</strong>
+          <span class="credit-link">Meet the 5-Member Team →</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Southern Leyte State University × Knitsman Studio — EC AH 05 Graphic Design Prototype</p>
+    </div>
+  </footer>
+
+  <!-- ================= APPLY NOW MODAL ================= -->
+  <div id="applyModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="applyModalTitle" hidden>
+    <div class="modal-box">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow eyebrow-gold">SLSU ADMISSIONS INQUIRY</p>
+          <h2 id="applyModalTitle">Apply: BA in Tailoring</h2>
+        </div>
+        <button class="modal-close" id="closeApplyModal" aria-label="Close modal" type="button">×</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="requirements-strip">
+          <strong>Key Requirements:</strong> Form 138 / SHS Card • SLSU Admission Exam Pass • 3-Piece Craft/Sketch Portfolio
+        </div>
+
+        <form id="applyForm">
+          <label class="form-label">
+            Full Name
+            <input type="text" required placeholder="Juan Dela Cruz" />
+          </label>
+          <label class="form-label">
+            Email Address
+            <input type="email" required placeholder="juan.delacruz@email.com" />
+          </label>
+          <label class="form-label">
+            Senior High School Strand
+            <select required>
+              <option value="">Select your strand</option>
+              <option>TVL – Dressmaking / Tailoring</option>
+              <option>Arts &amp; Design Track</option>
+              <option>HUMSS / ABM / STEM</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn-gold btn-full">Submit Application Inquiry →</button>
+        </form>
+
+        <div id="applySuccess" class="apply-success" hidden>
+          <h3>Application Inquiry Received!</h3>
+          <p>Thank you for your interest in SLSU’s Bachelor of Arts in Tailoring. Our admissions team will email you the prospectus and portfolio schedule.</p>
+          <button type="button" class="btn btn-navy" id="resetApplyModal">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= PILLAR DETAIL MODAL ================= -->
+  <div id="pillarModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="pillarModalTitle" hidden>
+    <div class="modal-box modal-sm">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow eyebrow-gold" id="pillarModalKicker">CORE PILLAR</p>
+          <h2 id="pillarModalTitle">Course Details</h2>
+        </div>
+        <button class="modal-close" id="closePillarModal" aria-label="Close details" type="button">×</button>
+      </div>
+      <div class="modal-body">
+        <p id="pillarModalDesc" class="pillar-modal-desc"></p>
+        <ul id="pillarModalCourses" class="pillar-course-list"></ul>
+        <button type="button" class="btn btn-navy btn-full open-apply-from-pillar">Inquire About This Track →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
