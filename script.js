@@ -1,4 +1,13 @@
-// ================= 1. CURRICULUM TAB FILTERING =================
+// ================= HELPERS =================
+function openModal(modal) {
+  if (modal) modal.hidden = false;
+}
+
+function closeModal(modal) {
+  if (modal) modal.hidden = true;
+}
+
+// ================= 1. CURRICULUM TAB FILTERING (HOMEPAGE) =================
 const tabButtons = document.querySelectorAll('.tab-btn');
 const studioCards = document.querySelectorAll('.studio-card');
 
@@ -21,21 +30,13 @@ tabButtons.forEach((btn) => {
   });
 });
 
-// ================= 2. APPLY NOW MODAL =================
+// ================= 2. APPLY NOW MODAL (BOTH PAGES) =================
 const applyModal = document.getElementById('applyModal');
 const openApplyBtns = document.querySelectorAll('.open-apply-modal');
 const closeApplyBtn = document.getElementById('closeApplyModal');
 const applyForm = document.getElementById('applyForm');
 const applySuccess = document.getElementById('applySuccess');
 const resetApplyBtn = document.getElementById('resetApplyModal');
-
-function openModal(modal) {
-  if (modal) modal.hidden = false;
-}
-
-function closeModal(modal) {
-  if (modal) modal.hidden = true;
-}
 
 openApplyBtns.forEach((btn) => {
   btn.addEventListener('click', () => openModal(applyModal));
@@ -62,7 +63,7 @@ if (resetApplyBtn) {
   });
 }
 
-// ================= 3. CURRICULUM PILLAR DETAIL MODAL =================
+// ================= 3. CURRICULUM PILLAR DETAIL MODAL (HOMEPAGE) =================
 const pillarData = {
   pattern: {
     kicker: 'PILLAR 01 • PATTERN ENGINEERING',
@@ -136,7 +137,55 @@ if (applyFromPillarBtn) {
   });
 }
 
-// Close modals on backdrop click or Escape key
+// ================= 4. MEMBER LOGO & BIO MODAL (ABOUT PAGE) =================
+const memberCards = Array.from(document.querySelectorAll('.member-card'));
+const memberModal = document.getElementById('memberModal');
+const closeMemberBtn = document.getElementById('closeMemberModal');
+const prevMemberBtn = document.getElementById('prevMemberBtn');
+const nextMemberBtn = document.getElementById('nextMemberBtn');
+
+let currentMemberIdx = 0;
+
+function showMemberModal(index) {
+  if (!memberCards.length || !memberModal) return;
+  currentMemberIdx = (index + memberCards.length) % memberCards.length;
+  const card = memberCards[currentMemberIdx];
+
+  const img = card.querySelector('img');
+  const modalImg = document.getElementById('memberModalImg');
+  modalImg.src = img ? img.getAttribute('src') : '';
+  modalImg.alt = img ? img.getAttribute('alt') : '';
+
+  document.getElementById('memberModalName').textContent = card.querySelector('h3').textContent;
+  document.getElementById('memberModalRole').textContent = card.querySelector('.role-badge').textContent;
+  document.getElementById('memberModalBio').textContent = card.querySelector('.member-bio').textContent;
+
+  const contribEl = document.getElementById('memberModalContrib');
+  contribEl.textContent = card.dataset.contrib || '';
+  contribEl.style.display = card.dataset.contrib ? 'inline-block' : 'none';
+
+  openModal(memberModal);
+}
+
+memberCards.forEach((card, idx) => {
+  card.querySelectorAll('.open-member-modal').forEach((trigger) => {
+    trigger.addEventListener('click', () => showMemberModal(idx));
+  });
+});
+
+if (closeMemberBtn) {
+  closeMemberBtn.addEventListener('click', () => closeModal(memberModal));
+}
+
+if (prevMemberBtn) {
+  prevMemberBtn.addEventListener('click', () => showMemberModal(currentMemberIdx - 1));
+}
+
+if (nextMemberBtn) {
+  nextMemberBtn.addEventListener('click', () => showMemberModal(currentMemberIdx + 1));
+}
+
+// ================= 5. GLOBAL MODAL CLOSE (BACKDROP & ESC) =================
 document.querySelectorAll('.modal-backdrop').forEach((backdrop) => {
   backdrop.addEventListener('click', (e) => {
     if (e.target === backdrop) closeModal(backdrop);
@@ -147,5 +196,6 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') {
     closeModal(applyModal);
     closeModal(pillarModal);
+    closeModal(memberModal);
   }
 });

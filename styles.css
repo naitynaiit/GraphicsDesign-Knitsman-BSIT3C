@@ -124,6 +124,16 @@ body {
   background: var(--navy-soft);
 }
 
+.btn-outline-navy {
+  background: var(--white);
+  color: var(--navy);
+  border: 1.5px solid var(--navy);
+}
+
+.btn-outline-navy:hover {
+  background: #F3F4F6;
+}
+
 .btn-gold {
   background: var(--gold);
   color: var(--navy);
@@ -189,7 +199,6 @@ body {
   flex-shrink: 0;
 }
 
-/* contain = the seal is never cropped */
 .logo-circle img {
   object-fit: contain;
 }
@@ -671,6 +680,12 @@ body {
   color: var(--navy);
 }
 
+.team-subtitle {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
 .team-grid {
   display: flex;
   flex-wrap: wrap;
@@ -685,19 +700,36 @@ body {
   border-radius: 14px;
   padding: 24px;
   box-shadow: 0 4px 16px rgba(27, 46, 75, 0.04);
+  display: flex;
+  flex-direction: column;
 }
 
 .member-logo-pedestal {
+  width: 100%;
   height: 200px;
   background: var(--cream);
   border: 1px solid #E8DEDA;
   border-radius: 12px;
   padding: 24px;
   margin-bottom: 20px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.member-logo-pedestal:hover {
+  transform: translateY(-2px);
+  border-color: var(--burgundy);
+  box-shadow: 0 8px 20px rgba(114, 36, 55, 0.12);
 }
 
 .member-logo-pedestal img {
   object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.member-logo-pedestal:hover img {
+  transform: scale(1.05);
 }
 
 .member-logo-pedestal .slot-fallback {
@@ -711,6 +743,25 @@ body {
   color: var(--muted);
 }
 
+.pedestal-hint {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  background: rgba(114, 36, 55, 0.9);
+  color: var(--white);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.member-logo-pedestal:hover .pedestal-hint,
+.member-logo-pedestal:focus-visible .pedestal-hint {
+  opacity: 1;
+}
+
 .member-card h3 {
   font-family: var(--font-serif);
   font-size: 23px;
@@ -720,6 +771,7 @@ body {
 
 .role-badge {
   display: inline-block;
+  align-self: flex-start;
   padding: 5px 14px;
   border-radius: 999px;
   background: var(--blush);
@@ -729,9 +781,32 @@ body {
   margin-bottom: 14px;
 }
 
-.member-card p {
+.member-bio {
   font-size: 14px;
   color: var(--muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+
+.read-more-btn {
+  margin-top: auto;
+  align-self: flex-start;
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--burgundy);
+  cursor: pointer;
+}
+
+.read-more-btn:hover {
+  text-decoration: underline;
 }
 
 /* ================= FOOTER ================= */
@@ -890,6 +965,10 @@ body {
   max-width: 480px;
 }
 
+.modal-member {
+  max-width: 700px;
+}
+
 .modal-header {
   background: var(--navy);
   color: var(--white);
@@ -897,6 +976,10 @@ body {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
+}
+
+.modal-header-burgundy {
+  background: var(--burgundy);
 }
 
 .modal-header h2 {
@@ -989,6 +1072,55 @@ body {
   color: var(--navy);
 }
 
+.member-modal-grid {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.member-modal-stage {
+  width: 100%;
+  height: 240px;
+  background: var(--white);
+  border: 1.5px solid #E5DDD9;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.member-modal-stage img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.contrib-tag {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--burgundy);
+  background: var(--blush);
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin-bottom: 14px;
+  display: inline-block;
+}
+
+.member-modal-bio {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--ink);
+  margin-bottom: 22px;
+}
+
+.modal-nav-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
 /* ================= RESPONSIVE FALLBACK ================= */
 @media (max-width: 1024px) {
   .hero-card,
@@ -1036,5 +1168,11 @@ body {
   }
   .agency-credit-card {
     width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .member-modal-grid {
+    grid-template-columns: 1fr;
   }
 }
